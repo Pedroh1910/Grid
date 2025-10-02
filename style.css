@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    
+    display: grid;
+
+    gap: 10px;
+
+    grid-template-areas:
+        "cabecalho cabecalho cabecalho"
+        "nav principal aside"
+        "rodape rodape rodape";
+
+    grid-template-columns: 170px 1fr 170px;
+
+    grid-template-rows: 90px 1fr 90px;
+}
+
+.cabecalho {
+    grid-area: cabecalho;
+    background-color: #D3D3D3;
+}
+
+.menu-navegacao {
+    grid-area: nav;
+    background-color: #98FB98;
+}
+
+.conteudo-principal {
+    grid-area: principal;
+    background-color: #B0E0E6;
+}
+
+.barra-lateral {
+    grid-area: aside;
+    background-color: #FF6347;
+}
+
+.rodape {
+    grid-area: rodape;
+    background-color: #D3D3D3;
+}
+
+.container > * {
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: center;
+    color: #333;
+    font-weight: bold;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
